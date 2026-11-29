@@ -82,6 +82,28 @@ footer{border-color:#ffffff1a}footer>p,footer>a:last-child{color:#a7a59e}.educat
 #three-scene{perspective:900px;overflow:visible}.scene-fallback{position:absolute;inset:0;display:grid;place-items:center;transform-style:preserve-3d;transform:rotateX(var(--rotate-x,-12deg)) rotateY(var(--rotate-y,-24deg));transition:transform .08s linear;pointer-events:none}.three-ready .scene-fallback{display:none}.fallback-core{position:absolute;width:104px;height:104px;display:grid;place-items:center;transform-style:preserve-3d;transform:rotateX(55deg) rotateY(40deg);border:1px solid #ff655a;background:linear-gradient(135deg,#f0443833,#f0443806);box-shadow:0 0 40px #f0443825,inset 0 0 28px #f0443820;color:#ff8078;font:500 18px "DM Mono",monospace;letter-spacing:.08em}.fallback-core:before,.fallback-core:after{content:"";position:absolute;inset:0;border:1px solid #f04438a0;transform:translateZ(40px)}.fallback-core:after{transform:rotateY(90deg) translateZ(52px);width:104px;height:104px}.fallback-orbit{position:absolute;width:250px;height:250px;border:1px solid #f0443866;border-radius:50%;transform-style:preserve-3d}.orbit-one{transform:rotateX(68deg) rotateY(-20deg)}.orbit-two{width:300px;height:180px;transform:rotateY(63deg) rotateX(20deg);border-color:#f2e9dc55}.fallback-link{position:absolute;left:50%;top:50%;height:1px;width:118px;background:linear-gradient(90deg,#f04438cc,#f0443820);transform-origin:left center}.link-one{transform:rotate(-146deg) translateZ(15px)}.link-two{transform:rotate(-35deg) translateZ(-10px);width:132px}.link-three{transform:rotate(135deg) translateZ(22px);width:123px}.link-four{transform:rotate(28deg) translateZ(24px);width:126px}.fallback-node{pointer-events:auto;position:absolute;width:40px;height:40px;display:grid;place-items:center;border:1px solid #f04438aa;border-radius:50%;background:#171817;color:#ff786e;box-shadow:0 0 24px #f0443830;font:12px "DM Mono",monospace;cursor:pointer;transform:translateZ(28px);transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}.fallback-node:hover,.fallback-node.is-selected{background:#f04438;color:#fff;box-shadow:0 0 34px #f0443870;transform:translateZ(48px) scale(1.12)}.node-one{left:23%;top:25%}.node-two{right:18%;top:32%}.node-three{left:30%;bottom:20%}.node-four{right:25%;bottom:22%}.node-five{left:48%;top:10%}.scene-fallback:after{content:"01 / 10";position:absolute;right:9%;top:12%;color:#ff8078;font:9px "DM Mono",monospace;letter-spacing:.12em;transform:translateZ(20px)}
 @media(prefers-reduced-motion:reduce){.scene-fallback{transition:none}.fallback-node{transition:none}}
 
+
+.project-card{margin-top:34px;max-width:790px;padding:24px 26px 22px;border:1px solid #ffffff2b;background:linear-gradient(135deg,#1a1c1b,#131414);box-shadow:0 20px 55px #0003;position:relative;overflow:hidden}.project-card:before{content:"";position:absolute;right:-65px;top:-85px;width:210px;height:210px;border:1px solid #f0443840;border-radius:50%;box-shadow:0 0 0 22px #f0443808,0 0 0 48px #f0443806}.project-topline{display:flex;justify-content:space-between;gap:20px;color:#aaa9a3;font:9px var(--mono);letter-spacing:.1em}.project-topline span:first-child{color:#f04438}.project-card h3{font:500 clamp(27px,4vw,38px) var(--sans);letter-spacing:-.06em;margin:29px 0 12px;position:relative}.project-description{font:13px/1.85 var(--sans);color:#bebcb5;max-width:600px;position:relative}.project-link{display:inline-flex;align-items:center;gap:12px;margin-top:19px;color:#f3f1eb;font:10px var(--mono);text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid #f0443870;padding-bottom:6px;position:relative}.project-link span{color:#f04438}@media(max-width:520px){.project-card{padding:20px 17px}.project-description br{display:none}}
+.contact-links{display:grid;gap:18px;max-width:700px}.contact-item{display:grid;grid-template-columns:90px minmax(0,1fr);gap:14px;align-items:baseline}.contact-label{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#f04438}.contact-item a{overflow-wrap:anywhere}.contact-intro{max-width:470px;color:#c2c0b9;font-size:14px;line-height:1.8;margin:0 0 24px}
+
+    /* Polished motion: quiet entrances, soft highlights, and considered hover states */
+    @keyframes luxury-arrive{from{opacity:0;transform:translate3d(0,20px,0);filter:blur(4px)}to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
+    @keyframes glint{0%,68%,100%{background-position:-180% 0}82%{background-position:180% 0}}
+    @keyframes ambient-pulse{0%,100%{opacity:.26;transform:scale(.96)}50%{opacity:.55;transform:scale(1.04)}}
+    body.motion-ready .section-label,body.motion-ready .about-content,body.motion-ready .academics-content,body.motion-ready .work-content,body.motion-ready .open-content,body.motion-ready .contact-content{opacity:0;transform:translate3d(0,22px,0);filter:blur(4px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),filter .8s cubic-bezier(.2,.7,.2,1)}
+    body.motion-ready .is-visible{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+    body.motion-ready .project-card,body.motion-ready .education-card{opacity:0;transform:translate3d(0,16px,0);transition:opacity .75s cubic-bezier(.2,.7,.2,1) .12s,transform .75s cubic-bezier(.2,.7,.2,1) .12s,border-color .3s ease,background-color .3s ease}
+    body.motion-ready .project-card.is-visible,body.motion-ready .education-card.is-visible{opacity:1;transform:translate3d(0,0,0)}
+    nav a{position:relative;padding:9px 0}nav a:after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:#f04438;transform:scaleX(0);transform-origin:left;transition:transform .28s cubic-bezier(.2,.7,.2,1)}nav a:hover:after,nav a:focus-visible:after{transform:scaleX(1)}
+    .button-dark{position:relative;overflow:hidden;box-shadow:0 8px 28px #f0443825}.button-dark:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff40 48%,transparent 66%);background-size:220% 100%;background-position:-180% 0;transition:background-position .7s ease}.button-dark:hover:after{background-position:180% 0}.button-dark span{transition:transform .25s ease}.button-dark:hover span{transform:translateY(3px)}
+    .hero-art{transition:border-color .35s ease,box-shadow .45s ease}.hero-art:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 45%,#f044381c,transparent 58%);animation:ambient-pulse 8s ease-in-out infinite}.hero-art:hover{border-color:#ff776c;box-shadow:inset 0 0 100px #f0443818,0 24px 80px #000b}
+    .project-card{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s ease,box-shadow .35s ease}.project-card:hover{transform:translateY(-5px);border-color:#f0443880;box-shadow:0 27px 70px #0006}.project-card:after{content:"";position:absolute;top:0;left:0;width:100%;height:1px;background:linear-gradient(90deg,transparent,#f04438,transparent);transform:scaleX(.25);transform-origin:left;transition:transform .5s ease}.project-card:hover:after{transform:scaleX(1)}
+    .contact-links a{transition:color .25s ease,border-color .25s ease,letter-spacing .25s ease}.contact-links a:hover{letter-spacing:.015em}.repo-link span,.project-link span,.pr-arrow{transition:transform .25s ease}.repo-link:hover span,.project-link:hover span,.pr-list a:hover .pr-arrow{transform:translate(2px,-2px)}
+    @media(prefers-reduced-motion:reduce){body.motion-ready .section-label,body.motion-ready .about-content,body.motion-ready .academics-content,body.motion-ready .work-content,body.motion-ready .open-content,body.motion-ready .contact-content,body.motion-ready .project-card,body.motion-ready .education-card{opacity:1;transform:none;filter:none;transition:none} .hero-art:after{animation:none}.button-dark:after{display:none}}
+
+
+    #cursor-trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1000;mix-blend-mode:screen}
+    @media(pointer:coarse),(prefers-reduced-motion:reduce){#cursor-trail{display:none}}
     </style>
     <script type="importmap">
       {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}
@@ -415,7 +437,12 @@ if (mount) {
         <div class="section-label"><span>03</span> SELECTED WORK</div>
         <div class="work-content">
           <h2>Things I’ve built<span class="accent">.</span></h2>
-          <p class="empty-note">Projects will appear here after you share the ones you’d like to feature.</p>
+          <article class="project-card">
+            <div class="project-topline"><span>FULL-STACK · CIVIC TECH</span><span>01 / 01</span></div>
+            <h3>YojanaSetu</h3>
+            <p class="project-description">A civic-tech portal for discovering Indian welfare schemes and checking potential eligibility.<br />It pairs a multilingual frontend with a FastAPI backend, rules engine, verified scheme data, and an AI assistant.</p>
+            <a class="project-link" href="https://github.com/Nipunpinu/DevStorm-Hacktober-2026" target="_blank" rel="noreferrer">View source <span>↗</span></a>
+          </article>
         </div>
       </section>
 
@@ -443,15 +470,96 @@ if (mount) {
       <section class="contact" id="contact">
         <div class="section-label"><span>05</span> CONTACT</div>
         <div class="contact-content">
-          <p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p>
-          <h2>Let’s connect<span class="accent">.</span></h2>
+          <p class="eyebrow">HAVE A QUESTION OR AN IDEA?</p>
+          <h2>Say hello<span class="accent">.</span></h2>
+          <p class="contact-intro">Have something to ask or share? Reach me by email, or connect with me on LinkedIn.</p>
           <div class="contact-links">
-            <a class="email-link" href="mailto:shirishbishnoi219@gmail.com">shirishbishnoi219@gmail.com <span>↗</span></a>
-            <a class="email-link" href="https://www.linkedin.com/in/shirish-bishnoi-80b412361" target="_blank" rel="noreferrer">linkedin.com/in/shirish-bishnoi-80b412361 <span>↗</span></a>
+            <div class="contact-item"><span class="contact-label">Gmail</span><a class="email-link" href="mailto:shirishbishnoi219@gmail.com">shirishbishnoi219@gmail.com <span>↗</span></a></div>
+            <div class="contact-item"><span class="contact-label">LinkedIn</span><a class="email-link" href="https://www.linkedin.com/in/shirish-bishnoi-80b412361" target="_blank" rel="noreferrer">https://www.linkedin.com/in/shirish-bishnoi-80b412361 <span>↗</span></a></div>
           </div>
         </div>
       </section>
     </main>
     <footer><a class="wordmark" href="#top">SB<span>.</span></a><p>SHIRISH BISHNOI <span>·</span> CSE (AI/ML) <span>·</span> 2030</p><a href="#top">BACK TO TOP ↑</a></footer>
+
+    <script>
+      (() => {
+        const targets = document.querySelectorAll('.section-label,.about-content,.academics-content,.work-content,.open-content,.contact-content,.project-card,.education-card');
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+          targets.forEach((item) => item.classList.add('is-visible'));
+          return;
+        }
+        document.body.classList.add('motion-ready');
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14, rootMargin: '0px 0px -36px 0px' });
+        targets.forEach((item) => observer.observe(item));
+      })();
+    </script>
+
+    <canvas id="cursor-trail" aria-hidden="true"></canvas>
+    <script>
+      (() => {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || window.matchMedia('(pointer: coarse)').matches) return;
+        const canvas = document.getElementById('cursor-trail');
+        const ctx = canvas.getContext('2d', { alpha: true });
+        if (!ctx) return;
+        const points = [];
+        const lifetime = 720;
+        let frame = 0;
+        let pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+        const resize = () => {
+          pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.round(innerWidth * pixelRatio);
+          canvas.height = Math.round(innerHeight * pixelRatio);
+          canvas.style.width = `${innerWidth}px`;
+          canvas.style.height = `${innerHeight}px`;
+          ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+        };
+        const draw = (now) => {
+          frame = 0;
+          ctx.clearRect(0, 0, innerWidth, innerHeight);
+          while (points.length && now - points[0].time > lifetime) points.shift();
+          for (let i = 1; i < points.length; i++) {
+            const a = points[i - 1];
+            const b = points[i];
+            const age = (now - b.time) / lifetime;
+            const fade = Math.max(0, 1 - age);
+            const width = (1.2 + (1 - age) * 1.5) * (i / points.length);
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.quadraticCurveTo(a.x, a.y, b.x, b.y);
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            ctx.strokeStyle = `rgba(240,68,56,${fade * .24})`;
+            ctx.lineWidth = width * 5;
+            ctx.shadowBlur = 12;
+            ctx.shadowColor = `rgba(240,68,56,${fade * .35})`;
+            ctx.stroke();
+            ctx.strokeStyle = `rgba(255,183,159,${fade * .76})`;
+            ctx.lineWidth = Math.max(.45, width * .72);
+            ctx.shadowBlur = 3;
+            ctx.stroke();
+          }
+          ctx.shadowBlur = 0;
+          if (points.length) frame = requestAnimationFrame(draw);
+        };
+        const queueDraw = () => { if (!frame) frame = requestAnimationFrame(draw); };
+        window.addEventListener('pointermove', (event) => {
+          if (event.pointerType === 'touch') return;
+          points.push({ x: event.clientX, y: event.clientY, time: performance.now() });
+          while (points.length > 34) points.shift();
+          queueDraw();
+        }, { passive: true });
+        window.addEventListener('resize', resize, { passive: true });
+        window.addEventListener('blur', () => { points.length = 0; if (frame) cancelAnimationFrame(frame); frame = 0; ctx.clearRect(0, 0, innerWidth, innerHeight); });
+        resize();
+      })();
+    </script>
   </body>
 </html>
